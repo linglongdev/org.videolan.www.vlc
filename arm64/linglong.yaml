@@ -2,12 +2,12 @@
 #
 # SPDX-License-Identifier: LGPL-3.0-or-later
 
-version: "3.0.21.14"
+version: "3.0.21.15"
 
 package:
   id: "org.videolan.www.vlc"
   name: "VLC"
-  version: "3.0.21.14"
+  version: "3.0.21.15"
   kind: app
   description: |
     multimedia player and streamer
@@ -39,7 +39,7 @@ package:
     * vlc-plugin-visualization
 
 
-base: org.deepin.base/25.2.1
+base: org.deepin.base/25.2.2
 
 command:
   - "vlc.sh"
@@ -50,6 +50,9 @@ buildext:
       - vlc
     depends: # 运行时依赖，会包含在最终的应用或运行时中
       - vlc
+      - fcitx5-frontend-qt5
+      - dde-qt5xcb-plugin
+      - dde-qt5integration
 
 build: |
   ##Extract res
